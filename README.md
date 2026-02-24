@@ -38,7 +38,7 @@ This app **ONLY works on rooted Android devices** due to system-level permission
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/call-screening-app.git
+git clone https://github.com/tonypius/call-screening-app.git
 cd call-screening-app
 
 # Build debug APK
@@ -163,11 +163,11 @@ This project is licensed under the **GPL v3** - see the [LICENSE](LICENSE) file 
 
 - **Issues**: [GitHub Issues](../../issues)
 - **Discussions**: [GitHub Discussions](../../discussions)
-- **Email**: support@example.com
+- **Email**: tonypiusalapatt@gmail.com
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USERNAME/call-screening-app&type=Date)](https://star-history.com/#YOUR_USERNAME/call-screening-app&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=tonypius/call-screening-app&type=Date)](https://star-history.com/#tonypius/call-screening-app&Date)
 
 ---
 
