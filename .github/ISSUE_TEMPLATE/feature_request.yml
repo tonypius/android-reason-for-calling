@@ -1,0 +1,60 @@
+name: Feature Request
+
+about: Suggest an idea for this project
+
+name: 'Feature Request'
+title: '[FEATURE] '
+labels: ['enhancement']
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a new feature! Please provide as much detail as possible.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What problem does this feature solve?
+      placeholder: As a user, I want to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How should this feature work?
+      placeholder: The app should...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Solutions
+      description: Have you considered any alternatives?
+      placeholder: I've also thought about...
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is this feature?
+      options:
+        - Critical (blocking)
+        - High (important)
+        - Medium (nice to have)
+        - Low (optional)
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      description: Please confirm the following
+      options:
+        - label: I understand this is an open-source project maintained by volunteers
+          required: true
+        - label: I'm willing to help implement this feature or provide testing
+          required: false

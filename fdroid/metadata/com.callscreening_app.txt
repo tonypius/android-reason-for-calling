@@ -1,0 +1,86 @@
+Categories:
+  - Phone & SMS
+License: GPL-3.0-or-later
+Author Name: CallScreeningApp
+Author Email: support@example.com
+Web Site: https://github.com/yourusername/call-screening-app
+Source Code: https://github.com/yourusername/call-screening-app
+Issue Tracker: https://github.com/yourusername/call-screening-app/issues
+Changelog: https://github.com/yourusername/call-screening-app/blob/main/CHANGELOG.md
+
+Summary: Call screening with live transcription
+Description: |
+  <p>
+  Automatically screen incoming calls and see real-time transcription of what the caller is saying. Decide whether to answer, block, or send a custom response.
+  </p>
+  
+  <b>Features:</b>
+  * Automatic call screening for unknown numbers
+  * Real-time speech-to-text transcription
+  * Full audio recording of calls
+  * Answer, Block, or Send Custom Response
+  * Privacy-first - all processing happens on-device
+  * Call history with searchable transcriptions
+  * Works with headphones and Bluetooth
+  
+  <b>Requirements:</b>
+  * Rooted Android device (Android 10+)
+  * Magisk or custom recovery
+  * App must be installed as system app
+  
+  <b>Privacy:</b>
+  * All speech recognition is on-device (Vosk)
+  * No cloud services or data collection
+  * No analytics or tracking
+  * Recordings stored locally only
+  
+  <b>Note:</b>
+  This app requires a rooted Android device with the app installed as a privileged system app to access call audio streams. This is due to Android security restrictions. See the installation guide for details.
+
+Name:
+  en: Call Screening
+
+Summary:
+  en: Screen calls with live transcription
+
+Description:
+  en: |-
+    Automatically screen incoming calls with real-time transcription using on-device speech recognition.
+
+Requires Root: Yes
+Requires Device: true
+
+Anti-Features:
+  - NonFreeNet
+  - NonFreeDep
+  - Tracking
+  - Ads
+
+Repo Type: git
+Repo: https://github.com/yourusername/call-screening-app.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+    output: build/outputs/apk/release/app-release-unsigned.apk
+
+Maintainer Notes: |
+  This app requires a rooted device and must be installed as a system app to access call audio streams (CAPTURE_AUDIO_OUTPUT permission).
+  
+  The app includes Vosk speech recognition library which is licensed under Apache 2.0 and is included in the APK.
+  
+  Build requirements:
+  - JDK 17
+  - Android SDK 34
+  - Gradle 8.0+
+  
+  The Magisk module in the magisk/ directory should be packaged separately as a zip file for users to flash.
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

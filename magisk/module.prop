@@ -1,0 +1,7 @@
+id=call_screening_magisk
+name=Call Screening System App
+version=v1.0.0
+versionCode=1
+author=CallScreeningApp
+description=Installs Call Screening App as a privileged system app to enable call audio capture. Requires the Call Screening APK to be installed first.
+minMagisk=23000
